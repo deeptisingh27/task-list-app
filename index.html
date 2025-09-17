@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task List Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Task List</h1>
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Enter a task..." />
+            <input type="date" id="dueDate" />
+            <select id="priority">
+                <option value="personal">Personal</option>
+                <option value="work">Work</option>
+                <option value="urgent">Urgent</option>
+            </select>
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search tasks..." />
+        <div class="filters">
+            <button type="button" data-filter="all">All</button>
+            <button type="button" data-filter="completed">Completed</button>
+            <button type="button" data-filter="incomplete">Incomplete</button>
+        </div>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
