@@ -19,6 +19,9 @@ How to Run:
 3) Open index.html in your browser.
 4) Start adding tasks.
 
+Live Demo:
+https://deeptisingh27.github.io/task-list-app/
+
 Screenshot:
 <img width="1912" height="890" alt="image" src="https://github.com/user-attachments/assets/8b5f39d1-6557-43ea-b65e-d9ecb0c36b5e" />
 
